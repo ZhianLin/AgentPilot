@@ -49,7 +49,7 @@ AgentPilot 帮助你的 Agent 从每一次试验中学习，选出更好的下�
 
 - **🧠 在线策略学习（Online Policy Learning）**：提升 AI 的学习能力——提出有前景的设计、决定下一步尝试什么，并合理分配预算。
 - **🛠️ Agent 工作区（Agent Workspaces）**：提供真实的执行环境，用于检验改进效果并从结果中学习。
-- **🛡️ [RSI Arena](arena/README.md)**：检验 AI 系统的学习与改进能力，而不只是它一次性的表现。
+- **🛡️ [RSI Arena](arena/README-ZH.md)**：检验 AI 系统的学习与改进能力，而不只是它一次性的表现。
 
 <p align="center">
   <a href="assets/agentpilot-overview.svg"><img src="assets/agentpilot-overview.svg" width="100%" alt="AgentPilot 总览"></a>
@@ -197,14 +197,14 @@ Keep my existing configuration and verify the installation.
 
 任务示例：`帮我提升这个项目的性能，让它运行得更快。`
 
-Agent 会补齐缺失的任务/评估输入，并检查 adapter、评估以及模型/worker 的配置；一切就绪后启动 RSI 循环，否则会说明还缺什么。[任务与评估配置](agentpilot/docs/host-coding.md#datasets-and-evaluation)。
+Agent 会补齐缺失的任务/评估输入，并检查 adapter、评估以及模型/worker 的配置；一切就绪后启动 RSI 循环，否则会说明还缺什么。[任务与评估配置](agentpilot/docs/host-coding-ZH.md#datasets-and-evaluation)。
 
-[接入其他 Agent](agentpilot/docs/host-coding.md#supported-hosts)。
+[接入其他 Agent](agentpilot/docs/host-coding-ZH.md#supported-hosts)。
 
 <details>
 <summary>👤 手动安装</summary>
 
-手动安装 skill 请参阅 [Agent 配置指南](agentpilot/docs/host-coding.md#install-once)。若要单独配置某个组件，按需选择：
+手动安装 skill 请参阅 [Agent 配置指南](agentpilot/docs/host-coding-ZH.md#install-once)。若要单独配置某个组件，按需选择：
 
 | 目标 | 从这里开始 | 用途 |
 | --- | --- | --- |
@@ -228,7 +228,7 @@ cd AgentPilot
 uv sync --project agentpilot/integrations/arena --locked --python 3.12
 ```
 
-[① 连接你的编码 Agent](agentpilot/integrations/arena/README.md#worker) → [② 准备你的程序与任务](agentpilot/integrations/arena/README.md#program) → [③ 选择策略](agentpilot/integrations/arena/README.md#policy) → [④ 开始改进](agentpilot/integrations/arena/README.md#run)。
+[① 连接你的编码 Agent](agentpilot/integrations/arena/README-ZH.md#worker) → [② 准备你的程序与任务](agentpilot/integrations/arena/README-ZH.md#program) → [③ 选择策略](agentpilot/integrations/arena/README-ZH.md#policy) → [④ 开始改进](agentpilot/integrations/arena/README-ZH.md#run)。
 
 <a id="quick-start-skills"></a>
 
@@ -239,7 +239,7 @@ uv venv --python 3.12 openspace/.venv
 uv pip install --python openspace/.venv/bin/python -e ./openspace
 ```
 
-[连接到你的 Agent](openspace/README.md#-path-a-for-your-agent)，或[直接在命令行运行任务](openspace/README.md#-path-b-command-line)。
+[连接到你的 Agent](openspace/README_zh.md#-路径-a为你的-agent-接入)，或[直接在命令行运行任务](openspace/README_zh.md#-路径-b命令行使用)。
 
 <a id="quick-start-arena"></a>
 
@@ -249,7 +249,7 @@ uv pip install --python openspace/.venv/bin/python -e ./openspace
 uv sync --project arena --locked --python 3.12
 ```
 
-[① 选择基准](arena/README.md#quick-start) → [② 配置改进方法](arena/README.md#configure-method) → [③ 评估学习能力](arena/README.md#run) → [④ 查看结果](arena/README.md#results)。
+[① 选择基准](arena/README-ZH.md#quick-start) → [② 配置改进方法](arena/README-ZH.md#configure-method) → [③ 评估学习能力](arena/README-ZH.md#run) → [④ 查看结果](arena/README-ZH.md#results)。
 
 </details>
 
@@ -323,7 +323,7 @@ AgentPilot 支持两种互补的学习机制：
 
 #### ✅ AgentPilot 的方案：从修补方法到发明方法
 
-AgentPilot 的[研究工作流](agentpilot/integrations/arena/docs/research.md)围绕明确的能力假设组织研究。
+AgentPilot 的[研究工作流](agentpilot/integrations/arena/docs/research-ZH.md)围绕明确的能力假设组织研究。
 
 提案者（proposer）研究任务、当前 harness 以及过往证据。
 
@@ -401,7 +401,7 @@ RSI Arena 把现有的任务基准扩展为对学习能力的评估。
 
 对 OpenEvolve 和 ShinkaEvolve 而言，上述规则只决定起始版本；随后由 LLM 结合其代码、参考程序与评估反馈提出修改。
 
-所有方法都用 Arena 进行评估，同时保留各自的执行工作流。详见[实验设置](arena/docs/evaluation.md#experimental-setup)。
+所有方法都用 Arena 进行评估，同时保留各自的执行工作流。详见[实验设置](arena/docs/evaluation-ZH.md#experimental-setup)。
 
 <a id="execution-vs-learning"></a>
 
@@ -474,7 +474,7 @@ AgentPilot 不只是修复已知的失败。
 
 ![在 12 道 Seen 任务上的配对反馈引导 UCB 与基于记忆的策略学习；另一条曲线显示全部 24 道 Seen 任务上最佳已接受分数](assets/results/03-policy-on-curve.png)
 
-[实验细节](arena/docs/evaluation.md)
+[实验细节](arena/docs/evaluation-ZH.md)
 
 ## 📖 代码结构
 

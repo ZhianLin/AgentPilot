@@ -1,5 +1,7 @@
 # BrowseComp-Plus benchmark
 
+**English** | [简体中文](README-ZH.md)
+
 Developer reference for the BrowseComp adapter. For installation and usage, start with [Arena setup](../../../../README.md), then follow [BrowseComp preparation](../../../../docs/browsecomp-plus.md). AgentPilot has a separate [integration guide](../../../../../agentpilot/integrations/arena/README.md).
 
 This package owns the 830-task BrowseComp-Plus catalog contract, deterministic 249-task development boundary, evaluator-only 581-task held-out boundary, BM25 search service, answer/citation parser, judge, and Harbor Terminus-2 adapter.

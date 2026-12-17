@@ -1,5 +1,7 @@
 # Transfer Terminal-Bench 2.1 Images
 
+**English** | [简体中文](tb21-exact-image-bundle-ZH.md)
+
 After [verifier preparation](tb21-offline-verifier.md), run these optional transfer commands from `arena/`.
 
 Use the verified `offline-verifier-authority.json` from preparation. The bundle preserves its exact base and verifier image IDs; it does not rebuild or pull replacements. Replace the paths and Docker sockets below with your source and destination locations.

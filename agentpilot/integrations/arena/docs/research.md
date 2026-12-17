@@ -1,5 +1,7 @@
 # Advanced Research Reference
 
+**English** | [简体中文](research-ZH.md)
+
 For installation, configuration, and a normal run, follow the [AgentPilot + Arena guide](../README.md#run). This reference is optional.
 
 ## Model Access

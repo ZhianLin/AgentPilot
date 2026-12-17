@@ -1,5 +1,7 @@
 # Use AgentPilot in your coding agent
 
+**English** | [简体中文](host-coding-ZH.md)
+
 Use `/agentpilot` (or your host’s spelling below) to prepare and run an RSI experiment. The current agent fills in missing task/eval inputs, then starts the existing Arena or core runner when its adapter and evaluation are ready. If a prerequisite is missing, it explains what is needed; it does not replace AgentPilot with its own editing loop.
 
 ## Install once

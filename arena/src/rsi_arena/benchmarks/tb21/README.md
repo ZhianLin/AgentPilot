@@ -1,5 +1,7 @@
 # Terminal-Bench 2.1 extra
 
+**English** | [简体中文](README-ZH.md)
+
 Developer reference for the TB2.1 adapter. Start with [Arena setup](../../../../README.md) and its [verifier preparation](../../../../docs/tb21-offline-verifier.md), or use the [AgentPilot integration guide](../../../../../agentpilot/integrations/arena/README.md).
 
 This package owns the Terminal-Bench 2.1 adapter, frozen official task identity, candidate/result binding, development publication, exact verifier authority, and Harbor-backed execution mapping. It consumes the shared `rsi_arena.benchmarks.harbor_runtime` substrate and does not define a method-specific A/B policy.

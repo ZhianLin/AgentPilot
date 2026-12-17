@@ -1,5 +1,7 @@
 # Set Up AgentPilot with Arena
 
+**English** | [简体中文](README-ZH.md)
+
 Complete the [repository installation](../../../README.md#quick-start-harness), then follow these four steps from the repository root. This workflow requires Linux, Docker and bubblewrap (`bwrap`); it uses a coding worker to improve a Harbor agent on AIME or Terminal-Bench 2.1.
 
 <a id="worker"></a>

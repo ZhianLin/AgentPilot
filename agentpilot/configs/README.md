@@ -1,5 +1,7 @@
 # Configuration Reference
 
+**English** | [简体中文](README-ZH.md)
+
 For installation and the reading order, start at [Quick Start](../../README.md#quick-start). This page describes the core TOML fields. Unknown framework keys are rejected; relative paths resolve from the TOML file's directory. `environment.settings` is validated by its adapter.
 
 Templates: [Textual Policy Learning](memory.template.toml), [UCB-based Policy Learning](ucb.template.toml), and a runnable [synthetic example](synthetic.example.toml). The Textual and UCB templates require an adapter and replacement of every `REPLACE_ME` value.

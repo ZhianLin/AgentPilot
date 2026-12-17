@@ -1,5 +1,7 @@
 # Run BrowseComp-Plus
 
+**English** | [简体中文](browsecomp-plus-ZH.md)
+
 Complete [Arena installation](../../README.md#quick-start-arena), then run these commands from `arena/`. The default candidate is a prompt used by the supplied reference runner; it does not need Harbor.
 
 ## ① Prepare the data and dependencies

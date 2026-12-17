@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** | [简体中文](README_zh.md)
+
 <picture>
     <img src="assets/logo_v2.png" width="280px" style="border: none; box-shadow: none;" alt="OpenSpace Logo">
 </picture>

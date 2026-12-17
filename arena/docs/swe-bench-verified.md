@@ -1,5 +1,7 @@
 # Run SWE-bench Verified
 
+**English** | [简体中文](swe-bench-verified-ZH.md)
+
 Complete [Arena installation](../../README.md#quick-start-arena), then run these commands from `arena/`. Supply the official 500-task Harbor-format dataset and replace `/path/to/...` below with local paths. Docker, bubblewrap and the Codex CLI must be available.
 
 ## ① Prepare Harbor and the dataset

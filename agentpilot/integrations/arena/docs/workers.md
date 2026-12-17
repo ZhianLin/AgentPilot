@@ -1,5 +1,7 @@
 # Connect a Worker
 
+**English** | [简体中文](workers-ZH.md)
+
 The worker runs your coding harness to edit code and conduct experiments. Save one configuration below as `runs/my-agent/worker.toml`:
 
 | Mode | Model and login |

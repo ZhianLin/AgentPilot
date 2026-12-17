@@ -1,5 +1,7 @@
 # OpenSpace Frontend
 
+**English** | [简体中文](README-ZH.md)
+
 A dashboard frontend for the OpenSpace, providing skill browsing, lineage visualization, and workflow inspection.
 
 This is the **local dashboard** for [OpenSpace v2](../../README.md), the skill-evolution component of [AgentPilot](../../../README.md). The hosted [OpenSpace Cloud](https://open-space.cloud) community platform remains a separate website. Start the commands below from `AgentPilot/openspace/`, with its Python environment activated.

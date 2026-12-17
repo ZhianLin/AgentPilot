@@ -1,5 +1,7 @@
 # Prepare Terminal-Bench 2.1 Images
 
+**English** | [简体中文](tb21-offline-verifier-ZH.md)
+
 Complete [Arena installation](../../README.md#quick-start-arena), then run these commands from `arena/` with Docker available.
 
 ## ① Check out the tasks

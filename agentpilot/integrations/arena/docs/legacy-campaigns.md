@@ -1,5 +1,7 @@
 # Legacy Campaigns
 
+**English** | [简体中文](legacy-campaigns-ZH.md)
+
 Reference for the original `agentpilot-arena launch` workflow. It uses the legacy Codex worker. For native/provider workers, follow the [current setup guide](../README.md). Complete the [repository installation](../../../../README.md#quick-start-harness) first. Run commands from the repository root in one Bash session, and use separate run and trace directories for each workflow.
 
 The method identifiers `memory` and `ucb` select Textual Policy Learning and UCB-based Policy Learning.

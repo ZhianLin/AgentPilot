@@ -1,5 +1,7 @@
 # Prepare Inputs and Continue AgentPilot
 
+**English** | [简体中文](preparation-ZH.md)
+
 Use this step when the initial program or evaluation is missing. Reuse compatible inputs and implemented adapters; a dataset or test command alone is not a runnable AgentPilot environment. Generic adapter development is a separate task. Working configurations can continue through the normal [setup and run guide](../README.md).
 
 ## Prepare with the current agent

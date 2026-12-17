@@ -1,5 +1,7 @@
 # AIME benchmark extra
 
+**English** | [简体中文](README-ZH.md)
+
 Developer reference for the AIME adapter. For installation and usage, follow [Arena setup](../../../../README.md) or the [AgentPilot integration guide](../../../../../agentpilot/integrations/arena/README.md).
 
 This extra provides the repository-supported AIME 2024+2025 benchmark adapter. It is concrete benchmark code and is not part of the benchmark-agnostic Arena kernel.

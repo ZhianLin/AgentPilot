@@ -1,5 +1,7 @@
 # SWE-bench Verified extra
 
+**English** | [简体中文](README-ZH.md)
+
 Developer reference for the SWE adapter. For installation and usage, start with [Arena setup](../../../../README.md), then follow [SWE preparation](../../../../docs/swe-bench-verified.md). AgentPilot has a separate [integration guide](../../../../../agentpilot/integrations/arena/README.md).
 
 This extra owns the concrete SWE-bench Verified task and execution code. It is not imported by the benchmark-agnostic Arena lifecycle; the kernel composition root constructs it only when `benchmark.name` selects SWE.

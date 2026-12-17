@@ -1,5 +1,7 @@
 # Evaluating Learning Ability: Protocol and Results
 
+**English** | [简体中文](evaluation-ZH.md)
+
 RSI Arena evaluates how effectively AI systems learn from seen tasks and whether the resulting performance gains generalize to unseen tasks. Learning can draw on permitted development materials and execution experience, while validation scores guide candidate selection. This page documents the evaluation protocol, experimental setup, and observed results.
 
 - [Evaluation protocol](#evaluation-protocol)

@@ -1,3 +1,5 @@
+**English** | [简体中文](environment-adapters-ZH.md)
+
 # Core Environment Interface Reference
 
 This reference is for developers implementing AgentPilot's environment bindings. Adding a benchmark through these interfaces requires implementing the task source, action runner, evaluation plan and result integration. The existing runnable workflow and coding-worker setup are documented in the [AIME/Terminal-Bench setup guide](../integrations/arena/README.md).
